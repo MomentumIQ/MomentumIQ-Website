@@ -128,4 +128,4 @@ When making architectural changes — new shared files, new patterns, changes to
 ## gstack
 - Use the `/browse` skill from gstack for all web browsing.
 - Never use `mcp__claude-in-chrome__*` tools.
-- Available skills: /office-hours, /plan-ceo-review, /plan-eng-review, /plan-design-review, /review, /qa, /ship, /retro, /document-release.
+- Available skills: /office-hours, /plan-ceo-review, /plan-eng-review, /plan-design-review, /review, /qa, /gstack-ship, /retro, /document-release.
